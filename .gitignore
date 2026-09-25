@@ -37,8 +37,6 @@ testem.log
 Thumbs.db
 
 # Local / secrets / generated seed junk
-.env
-.env.local
 .supabase_home/
 supabase/_seed_batches/
 supabase/_seed_chunks/
@@ -50,3 +48,4 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+config.bat
